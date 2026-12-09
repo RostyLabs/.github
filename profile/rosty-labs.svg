@@ -1,25 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="220" viewBox="0 0 1040 220" role="img" aria-labelledby="title">
-  <title id="title">Rosty Labs — desenvolvimento web</title>
-  <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#0B1224"/><stop offset="1" stop-color="#172650"/>
-    </linearGradient>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <path d="M26 0H0V26" fill="none" stroke="#6A8AFF" stroke-width="1" opacity=".2"/>
-    </pattern>
-  </defs>
-  <rect width="1040" height="220" rx="22" fill="url(#surface)"/>
-  <path d="M782 0H1018a22 22 0 0 1 22 22v176a22 22 0 0 1-22 22H632z" fill="url(#grid)"/>
-  <path d="M782 0 632 220M936 0 786 220" fill="none" stroke="#6280E9" opacity=".42"/>
-  <g transform="translate(61 61)">
-    <rect width="98" height="98" rx="22" fill="#F3F6FF"/>
-    <g transform="translate(15 15)">
-      <path fill="#0B1224" d="M13 6h27c14 0 23 8 23 21 0 9-5 16-14 20l15 15H49L31 48h10c8 0 12-4 12-12S49 24 41 24H23v40H13V6Z"/>
-      <path fill="#2F55FF" d="M5 25h8v10H5zm0 14h8v10H5zm8 10h10l15 15H13z"/>
-    </g>
-  </g>
-  <text x="190" y="118" fill="#F4F7FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="-2">Rosty Labs</text>
-  <text x="193" y="151" fill="#AFBCDB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="2">ESTÚDIO DE DESENVOLVIMENTO WEB</text>
-  <path d="M917 66h53v53M970 66l-72 72" fill="none" stroke="#8EA7FF" stroke-width="2"/>
-  <rect x="902" y="93" width="68" height="68" rx="8" fill="none" stroke="#6784E8" stroke-width="1.4" opacity=".58"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 296" width="1200" height="296" role="img" aria-labelledby="title">
+<title id="title">Rosty Labs</title>
+<defs>
+ <linearGradient id="noite" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1224"/><stop offset="1" stop-color="#101E3B"/></linearGradient>
+ <radialGradient id="aurora" cx="82%" cy="56%" r="57%"><stop stop-color="#3954B6" stop-opacity=".67"/><stop offset=".57" stop-color="#192F6E" stop-opacity=".34"/><stop offset="1" stop-color="#0B1224" stop-opacity="0"/></radialGradient>
+ <linearGradient id="veio" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#1C325F" stop-opacity=".15"/><stop offset=".55" stop-color="#446CF1" stop-opacity=".7"/><stop offset="1" stop-color="#183278" stop-opacity=".12"/></linearGradient>
+ <linearGradient id="cristal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F0F6FF"/><stop offset=".58" stop-color="#C0D1FF"/><stop offset="1" stop-color="#6891FF"/></linearGradient>
+ <linearGradient id="fio" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#2F55FF" stop-opacity="0"/><stop offset=".68" stop-color="#81ACFF"/><stop offset="1" stop-color="#A4BDF8" stop-opacity=".18"/></linearGradient>
+ <clipPath id="c"><rect width="1200" height="296" rx="22"/></clipPath>
+ <path id="simbolo" d="M13 6h27c14 0 23 8 23 21 0 9-5 16-14 20l15 15H49L31 48h10c8 0 12-4 12-12S49 24 41 24H23v40H13V6Z"/>
+ <path id="pixel" d="M5 25h8v10H5zm0 14h8v10H5zm8 10h10l15 15H13z"/>
+</defs>
+<g clip-path="url(#c)">
+ <rect width="1200" height="296" fill="url(#noite)"/>
+ <rect width="1200" height="296" fill="url(#aurora)"/>
+ <path d="M417 295C603 272 658 108 855 102c134-4 211 90 345-3v145c-104 46-199-26-300-19-169 11-265 127-483 70Z" fill="url(#veio)"/>
+ <g fill="none" stroke-width="1"><path d="M 465 267 C 577 255 715 92 887 114 S 1063 199 1240 101" stroke="#B9D3FF" opacity=".42"/>
+<path d="M 476 274 C 588 262 726 93.8 890 118 S 1069 204 1243 106" stroke="#729BFA" opacity=".29"/>
+<path d="M 487 281 C 599 269 737 95.6 893 122 S 1075 209 1246 111" stroke="#729BFA" opacity=".29"/>
+<path d="M 498 288 C 610 276 748 97.4 896 126 S 1081 214 1249 116" stroke="#B9D3FF" opacity=".42"/>
+<path d="M 509 295 C 621 283 759 99.2 899 130 S 1087 219 1252 121" stroke="#729BFA" opacity=".29"/>
+<path d="M 520 302 C 632 290 770 101 902 134 S 1093 224 1255 126" stroke="#729BFA" opacity=".29"/>
+<path d="M 531 309 C 643 297 781 102.8 905 138 S 1099 229 1258 131" stroke="#B9D3FF" opacity=".42"/>
+<path d="M 542 316 C 654 304 792 104.6 908 142 S 1105 234 1261 136" stroke="#729BFA" opacity=".29"/>
+<path d="M 553 323 C 665 311 803 106.4 911 146 S 1111 239 1264 141" stroke="#729BFA" opacity=".29"/>
+<path d="M 564 330 C 676 318 814 108.2 914 150 S 1117 244 1267 146" stroke="#B9D3FF" opacity=".42"/>
+<path d="M 575 337 C 687 325 825 110 917 154 S 1123 249 1270 151" stroke="#729BFA" opacity=".29"/>
+<path d="M 586 344 C 698 332 836 111.8 920 158 S 1129 254 1273 156" stroke="#729BFA" opacity=".29"/>
+<path d="M 597 351 C 709 339 847 113.6 923 162 S 1135 259 1276 161" stroke="#B9D3FF" opacity=".42"/>
+<path d="M 608 358 C 720 346 858 115.4 926 166 S 1141 264 1279 166" stroke="#729BFA" opacity=".29"/>
+<path d="M 619 365 C 731 353 869 117.2 929 170 S 1147 269 1282 171" stroke="#729BFA" opacity=".29"/>
+<path d="M 630 372 C 742 360 880 119 932 174 S 1153 274 1285 176" stroke="#B9D3FF" opacity=".42"/></g>
+ <path d="M495 272c146-4 214-156 400-155 141 1 216 75 305-7" fill="none" stroke="url(#fio)" stroke-width="2"/>
+ <g transform="translate(833 37) scale(3)">
+  <use href="#simbolo" transform="translate(4 6)" fill="#080E25" opacity=".56"/>
+  <use href="#simbolo" fill="url(#cristal)"/>
+  <use href="#pixel" fill="#6C92FF"/>
+ </g>
+ <g fill="#D7E4FF"><circle cx="678" cy="73" r="1.4" opacity=".59"/><circle cx="718" cy="104" r="1" opacity=".53"/><circle cx="1046" cy="42" r="1.5" opacity=".65"/><circle cx="1103" cy="71" r="1.2" opacity=".45"/><circle cx="1128" cy="59" r="1" opacity=".43"/></g>
+ <path d="M81 188h38" stroke="#7095FF" stroke-width="3" stroke-linecap="round"/>
+ <text x="76" y="159" fill="#F2F5FF" font-family="Segoe UI,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-3.5">Rosty <tspan fill="#A7BEFB" font-weight="400">Labs</tspan></text>
+</g>
 </svg>
