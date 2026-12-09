@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="220" viewBox="0 0 1040 220" role="img" aria-labelledby="title">
+  <title id="title">Rosty Labs — desenvolvimento web</title>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0B1224"/><stop offset="1" stop-color="#172650"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#6A8AFF" stroke-width="1" opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="1040" height="220" rx="22" fill="url(#surface)"/>
+  <path d="M782 0H1018a22 22 0 0 1 22 22v176a22 22 0 0 1-22 22H632z" fill="url(#grid)"/>
+  <path d="M782 0 632 220M936 0 786 220" fill="none" stroke="#6280E9" opacity=".42"/>
+  <g transform="translate(61 61)">
+    <rect width="98" height="98" rx="22" fill="#F3F6FF"/>
+    <g transform="translate(15 15)">
+      <path fill="#0B1224" d="M13 6h27c14 0 23 8 23 21 0 9-5 16-14 20l15 15H49L31 48h10c8 0 12-4 12-12S49 24 41 24H23v40H13V6Z"/>
+      <path fill="#2F55FF" d="M5 25h8v10H5zm0 14h8v10H5zm8 10h10l15 15H13z"/>
+    </g>
+  </g>
+  <text x="190" y="118" fill="#F4F7FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="-2">Rosty Labs</text>
+  <text x="193" y="151" fill="#AFBCDB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="2">ESTÚDIO DE DESENVOLVIMENTO WEB</text>
+  <path d="M917 66h53v53M970 66l-72 72" fill="none" stroke="#8EA7FF" stroke-width="2"/>
+  <rect x="902" y="93" width="68" height="68" rx="8" fill="none" stroke="#6784E8" stroke-width="1.4" opacity=".58"/>
+</svg>
