@@ -1,4 +1,4 @@
-[![Rosty Labs](./rosty-labs.svg)](https://rosty.com.br/)
+[![Rosty Labs](https://raw.githubusercontent.com/RostyLabs/.github/37afc10dbe3ddddbc387c04cef9294702d380ee7/profile/rosty-labs.svg)](https://rosty.com.br/)
 
 # Sites que trabalham pelo seu negócio
 
