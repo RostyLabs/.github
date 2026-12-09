@@ -1,15 +1,21 @@
 [![Rosty Labs](https://raw.githubusercontent.com/RostyLabs/.github/37afc10dbe3ddddbc387c04cef9294702d380ee7/profile/rosty-labs.svg)](https://rosty.com.br/)
 
-# Sites que trabalham pelo seu negócio
+# Rosty Labs
 
-A Rosty é um estúdio brasileiro de desenvolvimento web. Criamos sites profissionais, landing pages e catálogos digitais para empresas e profissionais autônomos.
+A Rosty cria sites para empresas que precisam apresentar seu trabalho, explicar uma oferta ou organizar o que vendem. Somos um estúdio brasileiro de desenvolvimento web.
 
-**[Conheça a Rosty](https://rosty.com.br/)** · **[Veja os projetos](https://rosty.com.br/projetos)** · **[Peça um orçamento](https://rosty.com.br/orcamento)**
+**[Explorar os projetos](https://rosty.com.br/projetos)** · **[Pedir orçamento](https://rosty.com.br/orcamento)**
 
-## O que a Rosty faz
+## Qual site combina com o seu negócio?
 
-- **Sites institucionais** para apresentar seu negócio e facilitar o contato.
-- **Landing pages** para explicar uma oferta e levar o visitante até o próximo passo.
-- **Catálogos digitais** para organizar produtos e serviços sem depender de um PDF.
+| Se você precisa… | A Rosty cria… |
+| --- | --- |
+| Mostrar o que sua empresa faz e facilitar o contato | Um **site institucional** com serviços, portfólio e canais de contato. |
+| Divulgar uma oferta com um próximo passo claro | Uma **landing page** para apresentar a oferta e levar a pessoa até o contato ou a compra. |
+| Mostrar produtos sem mandar um PDF novo a cada mudança | Um **catálogo digital** que o cliente consegue navegar pelo celular. |
 
-Esta é a casa da Rosty no GitHub. Para conhecer o trabalho do estúdio, comece pelo [portfólio](https://rosty.com.br/projetos).
+## Por onde começar
+
+Veja o [portfólio](https://rosty.com.br/projetos) para ter uma ideia do trabalho. Se já souber o que precisa, conte no [formulário de orçamento](https://rosty.com.br/orcamento) o que o site deve ajudar seu cliente a fazer. Não precisa chegar com o layout pronto.
+
+[rosty.com.br](https://rosty.com.br/)
